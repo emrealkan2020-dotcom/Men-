@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Endless Pizza – Menü</title>
+<meta name="claude:search" content="Endless Pizza için telefonda açılan dijital QR menü. Sınırsız pizza, sınırsız içecek ve tatlı paketi 399 TL olarak öne çıkar; altında pizzalar, kampanyalar, makarnalar, yan ürünler, içecekler ve soslar fiyatlarıyla listelenir. Sarı, kırmızı ve koyu renkli bir pizzacı menüsü.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffc928;--ink:#1e1912;--card:#fff;--muted:#5a4a22;--red:#b3121f;--line:rgba(30,25,18,.18);--hero:#1e1912;--heroink:#fff;--accent:#ffc928;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17130d;--ink:#f6efe0;--card:#241e16;--muted:#c8b98f;--red:#ff5a4d;--line:rgba(246,239,224,.16);--hero:#ffc928;--heroink:#1e1912;--accent:#1e1912}}
+:root[data-theme="dark"]{--bg:#17130d;--ink:#f6efe0;--card:#241e16;--muted:#c8b98f;--red:#ff5a4d;--line:rgba(246,239,224,.16);--hero:#ffc928;--heroink:#1e1912;--accent:#1e1912}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.5}
+.wrap{max-width:620px;margin:0 auto;padding:0 16px 48px}
+h1,h2,.big{font-weight:800;letter-spacing:-.025em;margin:0}
+header{padding:20px 0 12px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:20px;line-height:1;letter-spacing:-.01em;color:var(--ink)}
+.logo span{color:var(--red)}
+.hero{background:var(--hero);color:var(--heroink);border-radius:22px;padding:26px 20px 22px;position:relative;overflow:hidden}
+.hero .big{font-size:clamp(38px,12vw,60px);line-height:1}
+.hero ul{list-style:none;padding:0;margin:16px 0 0;font-size:18px;font-weight:500;display:grid;gap:4px;opacity:.92}
+.hero .price{margin-top:18px;display:flex;align-items:baseline;gap:8px}
+.hero .price b{font-weight:800;letter-spacing:-.03em;font-size:clamp(52px,17vw,84px);line-height:1;color:var(--accent);background:none}
+:root:not([data-theme="dark"]) .hero .price b{color:#ffc928}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero .price b{color:#b3121f}}
+:root[data-theme="dark"] .hero .price b{color:#b3121f}
+.hero .price i{font-style:normal;font-weight:700;font-size:20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);margin:14px -16px 0;padding:10px 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;border:2px solid var(--ink);border-radius:99px;padding:6px 14px}
+nav a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+section{margin-top:28px}
+h2{font-size:24px;margin-bottom:4px;letter-spacing:-.02em}
+.sub{margin:0 0 12px;color:var(--muted);font-size:14px}
+.card{background:var(--card);border-radius:16px;padding:14px 16px;margin-top:10px}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.sz{background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 6px;text-align:center}
+.sz small{display:block;font-size:12px;opacity:.85}
+.sz b{font-size:19px}
+.names{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:12px}
+.names span{font-size:14.5px;font-weight:500;border:1px solid var(--line);border-radius:99px;padding:3px 11px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row small{display:block;color:var(--muted);font-size:13px}
+.row b{white-space:nowrap;font-weight:700}
+.camp b.p{color:var(--red);font-size:18px}
+.note{font-size:13px;color:var(--muted);margin:10px 2px 0}
+h3{margin:16px 0 0;font-size:15px;font-weight:700;color:var(--red)}
+footer{margin-top:32px;text-align:center;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">ENDLESS <span>PİZZA</span></div></header>
+
+<div class="hero">
+<h1 class="big">Sınırsız<br>pizza</h1>
+<ul><li>Sınırsız pizza</li><li>Sınırsız içecek</li><li>Tatlı</li></ul>
+<div class="price"><b>399</b><i>TL</i></div>
+</div>
+
+<nav id="nav"></nav>
+<main id="app"></main>
+<footer>Fiyatlar TL cinsindendir.</footer>
+</div>
+
+<script>
+var sizes=function(a){return '<div class="sizes">'+[['Küçük','22 cm'],['Orta','28 cm'],['Büyük','36 cm']].map(function(s,i){return '<div class="sz"><small>'+s[0]+' · '+s[1]+'</small><b>'+a[i]+' TL</b></div>'}).join('')+'</div>'};
+var names=function(a){return '<div class="names">'+a.map(function(n){return '<span>'+n+'</span>'}).join('')+'</div>'};
+var rows=function(a){return '<div class="card">'+a.map(function(r){return '<div class="row"><div>'+r[0]+(r[2]?'<small>'+r[2]+'</small>':'')+'</div><b>'+r[1]+'</b></div>'}).join('')+'</div>'};
+var S=[
+['pizza','Pizzalar','',
+ '<h3>Aşırı hafif lezzetler</h3><div class="card">'+names(['Margarita','Salami','Peynirlim','Misto','Mantarlı','Carnaval','Patso','Party','Sucuklum'])+sizes([260,320,370])+'</div>'+
+ '<h3>Favori lezzetler</h3><div class="card">'+names(['Karışık','Etobur','Tavuklum','Berbeküs','Endless Special','Akdeniz','Buff','Mexico','Timo'])+sizes([280,350,400])+'</div>'+
+ '<h3>Şampiyon gurmeler</h3><div class="card">'+names(['Tonno','Kayseri Ateşi','Süper Fümeli','Kavurmalım','Turkish Mix','Çikolatalı'])+sizes([300,370,470])+'</div>'+
+ rows([['Dilim pizza','75 TL','Fırından taze çıkmış']])],
+['kampanya','Salon kampanyaları','Aşırı hafif ve favori lezzetlerde geçerlidir.',
+ '<div class="card camp">'+[['Süper Orta','Orta boy pizza + bardak içecek','349.99'],['Efsane Ortalar','2 orta boy pizza + 1 L Coca-Cola','599.99'],['Ayrılmaz 3’lü','1 büyük pizza + 1 L kola + 1 patates kızartması','549.99'],['Büyüklerin Efendisi','2 büyük pizza + 2 L kola + 1 patates kızartması','899.99']].map(function(c){return '<div class="row"><div><strong>'+c[0]+'</strong><small>'+c[1]+'</small></div><b class="p">'+c[2]+' TL</b></div>'}).join('')+'</div><p class="note">Paket alımlarda 30 TL fark alınır.</p>'],
+['makarna','Makarnalar','',
+ rows([['Penne kremalı','190 TL','Krema ve soya ile klasik penne'],['Pesto soslu','200 TL','Krema, pesto sos ve kuru fesleğen'],['Cheddar penne','210 TL','Bol cheddar ve kaşar, krema'],['Alfredo','230 TL','Krema, tavuk ve mantar'],['Penne körili tavuklu','240 TL','Krema, tavuk ve köri baharatı'],['Penne Çin usulü','250 TL','Tavuk, mantar, yeşil ve kırmızı biber, soya sosu']])],
+['yan','Yan ürünler','',
+ rows([['Nugget','4 adet 80 · 8 adet 125 · 12 adet 180 TL'],['Soğan halkası','4 adet 70 · 8 adet 105 · 12 adet 150 TL'],['Tavuk fileto','4 adet 120 · 8 adet 200 · 12 adet 290 TL'],['Elma dilim patates','küçük 130 · büyük 160 TL'],['Patates kızartması','küçük 120 · büyük 150 TL']].map(function(r){return [r[0],'<span style="font-weight:500;font-size:14px;white-space:normal;text-align:right;display:block">'+r[1]+'</span>']}))],
+['icecek','İçecekler','',
+ rows([['Bardak içecek','65 TL'],['Sınırsız içecek','100 TL'],['Coca-Cola 33 cl','75 TL'],['Fanta 33 cl','75 TL'],['Sprite 33 cl','75 TL'],['Fuse Tea 33 cl','75 TL'],['Coca-Cola 1 L','120 TL'],['Fanta 1 L','120 TL'],['Sprite 1 L','120 TL'],['Küçük ayran','35 TL'],['Büyük ayran','65 TL'],['Soda','45 TL'],['Su','20 TL']])],
+['sos','Soslar','',
+ rows([['Ketçap','7.50 TL'],['Mayonez','7.50 TL'],['Sarımsaklı mayonez','15 TL'],['Acı sos','15 TL'],['Barbekü sos','15 TL'],['Ranch sos','15 TL'],['Ballı hardallı sos','15 TL']])],
+['tatli','Tatlılar','',
+ rows([['Çikolatalı sufle','140 TL'],['Eker tatlı çeşitleri','90 TL']])]
+];
+document.getElementById('nav').innerHTML=S.map(function(s){return '<a href="#'+s[0]+'">'+s[1]+'</a>'}).join('');
+document.getElementById('app').innerHTML=S.map(function(s){return '<section id="'+s[0]+'"><h2>'+s[1]+'</h2>'+(s[2]?'<p class="sub">'+s[2]+'</p>':'')+s[3]+'</section>'}).join('');
+</script>
+</body>
+</html>
